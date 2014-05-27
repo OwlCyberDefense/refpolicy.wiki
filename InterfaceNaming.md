@@ -18,8 +18,7 @@ modulename[_modifier]_verb_predicate()
   (for corenetwork).                   
   ------------------------------------ ------------------------------------
 
-Common File Interface Elements {#CommonFileInterfaceElements}
-------------------------------
+##Common File Interface Elements
 
 These are applicable for all file object classes (file, lnk\_file,
 sock\_file, fifo\_file, blk\_file, chr\_file).
