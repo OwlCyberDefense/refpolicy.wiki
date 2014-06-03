@@ -7,9 +7,7 @@ development related discussion happens on this mailing list. The IRC
 channel, \#selinux on irc.freenode.net, is also appropriate for
 development discussions.
 
-Commit notification emails can be received on the [Reference Policy
-commits mailing
-list](http://oss.tresys.com/mailman/listinfo/refpolicy-commits).
+Reference Policy changes should be submitted by pull requests on GitHub or by sending patches to the mail list.
 
 ## Patches
 
