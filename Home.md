@@ -1,4 +1,4 @@
-#Project Overview
+#SELinux Reference Policy Project Overview
 
 The SELinux Reference Policy project (refpolicy) is a complete SELinux
 policy that can be used as the system policy for a variety of systems
