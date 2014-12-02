@@ -3,17 +3,11 @@ Download a Reference Policy Release
 
 ##Dependencies
 
-[Red Hat Enterprise Linux](http://www.redhat.com/rhel) 5 (and newer),
+[Red Hat Enterprise Linux](http://www.redhat.com/rhel),
 [Fedora](http://fedoraproject.org),
 [Gentoo](http://hardened.gentoo.org/selinux), and
 [Debian](http://www.debian.org) systems are already based on Reference
-Policy; thus, these systems have all requried dependencies. Deploying a
-monolithic Reference Policy to a RHEL4 system is possible without
-updates; however, deploying a modular Reference Policy to a RHEL4 system
-requires updated SELinux packages. Building Reference Policy on a RHEL4
-system also requires updated SELinux packages. RPMS for the policy and
-compiler toolchain (e.g., checkpolicy) for RHEL4 are available from the
-[CLIP](https://github.com/TresysTechnology/clip) project.
+Policy; thus, these systems have all requiried dependencies.
 
 ### Build dependencies
 
