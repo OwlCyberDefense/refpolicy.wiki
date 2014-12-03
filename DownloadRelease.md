@@ -18,16 +18,14 @@ policies:
 -   Policycoreutils 2.1.10 or higher
 -   Libsepol 2.1.4 or higher
 -   Libsemanage 2.0.29 or higher
--   Python PyXML (only required to regenerate config files and
-    documentation)
+-   Python 2.6 or higher (only required to regenerate config files and documentation)
 
 Reference Policy has the following build-time dependencies for
 monolithic policies:
 
 -   Checkpolicy 2.1.8 or higher
 -   Libsepol 2.1.4 or higher
--   Python PyXML (only required to regenerate config files and
-    documentation)
+-   Python 2.6 or higher (only required to regenerate config files and documentation)
 -   gcc
 
 ### Run-time dependencies
