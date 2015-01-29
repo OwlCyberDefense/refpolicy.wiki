@@ -15,7 +15,7 @@ components, like users and object classes, are still global in
 refpolicy, but almost all TE policy is now contained within a module.
 
 Let's create a new module called myapp. This is done by creating three
-files: myapp.te, mayapp.fc, and myapp.if. The file myapp.te file will
+files: myapp.te, myapp.fc, and myapp.if. The file myapp.te file will
 contain all of the policy private to this module, including any types or
 attributes. The file myapp.fc file will contain the file context
 labeling statement for this module. Finally, the file myapp.if will
