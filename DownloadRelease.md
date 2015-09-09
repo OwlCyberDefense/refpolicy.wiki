@@ -7,7 +7,7 @@ Download a Reference Policy Release
 [Fedora](http://fedoraproject.org),
 [Gentoo](http://hardened.gentoo.org/selinux), and
 [Debian](http://www.debian.org) systems are already based on Reference
-Policy; thus, these systems have all requiried dependencies.
+Policy; thus, these systems have all required dependencies.
 
 ### Build dependencies
 
