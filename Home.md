@@ -39,7 +39,7 @@ provide:
     modularity. Accesses to resources are abstracted, and implementation
     details are encapsulated in the module.
 
--   **Security Goals**: clearly stated security goals will for each
+-   **Security Goals**: clearly stated security goals will be stated for each
     component of the policy. This will allow policy developers to
     determine if a given component meets their security needs.
 
