@@ -50,13 +50,13 @@ should be organized in the following matter:
     4.  optional policy blocks, sorted by the name of the module being
         called
 
-Note: A module can call its own interfaces. Its preferred that an
+Note: A module can call its own interfaces. It is preferred that an
 interface not be created for internal-only use unless its a complicated
 concept that is being abstracted.
 
 #### Unconfined access rules
 
-These rules following the same rules as the local policy rules.
+These rules follow the same rules as the local policy rules.
 
 ## **Modulename.if files**
 
