@@ -11,7 +11,7 @@ development staff from [Tresys
 Technology](http://www.tresys.com/). The current release is
 available from the
 [[DownloadRelease]] page. The
-status page has more details on what is included in the current release.
+[[status|Status]] page has more details on what is included in the current release.
 
 The project is always looking for policy developers interested in
 contributing. See the
