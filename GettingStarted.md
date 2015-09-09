@@ -1,7 +1,7 @@
 #Getting Started with Reference Policy
 
 This guide will walk you through the basics of creating a new reference
-policy module. This will also serve as an introduction to the basics
+policy module. This will also serve as an introduction to the basic
 concepts and philosophy of refpolicy.
 
 ##Creating A Module
@@ -9,22 +9,22 @@ concepts and philosophy of refpolicy.
 Modules are the principal organizing component in refpolicy. A module
 contains the policy for an application or related group of applications,
 private and shared resources, labeling information, and interfaces that
-allow other modules access to the modules resources. The majority of the
+allow other modules access to the module's resources. The majority of the
 global policy has been eliminated in refpolicy. Certain policy
 components, like users and object classes, are still global in
 refpolicy, but almost all TE policy is now contained within a module.
 
-Let's create a new module called myapp. This is done by creating three
-files: myapp.te, myapp.fc, and myapp.if. The file myapp.te file will
+Let's create a new module called `myapp`. This is done by creating three
+files: `myapp.te`, `myapp.fc`, and `myapp.if`. The file `myapp.te` will
 contain all of the policy private to this module, including any types or
-attributes. The file myapp.fc file will contain the file context
-labeling statement for this module. Finally, the file myapp.if will
+attributes. The file `myapp.fc` file will contain the file context
+labeling statements for this module. Finally, the file `myapp.if` will
 contain the interfaces for this module (interfaces will be explained
 below).
 
 ### Module TE Policy {#ModuleTEPolicy}
 
-First create myapp.te and add the following:
+First create `myapp.te` and add the following:
 
 ``` {.wiki}
 policy_module(myapp,1.0)
@@ -99,7 +99,7 @@ Since the MCS policy has only one sensitivity (s0), this is
 automatically added by the gen\_context() macro, and should not be added
 by the user. The raw category set must be specified, instead of the
 translated category set (e.g.,
-"[SystemLow?](/projects/refpolicy/wiki/SystemLow)-[SystemHigh?](/projects/refpolicy/wiki/SystemHigh)").
+"SystemLow-SystemHigh").
 
 ### Module IF Policy {#ModuleIFPolicy}
 
@@ -178,11 +178,11 @@ permissions used by the interface must also be listed.
 ##Compiling Modules
 
 Two methods of building modules are supported, headers and complete
-source. Current systems, such as Fedora Core 5, which support loadable
+source. Current systems, that is Fedora Core 5 or newer, which support loadable
 policy modules should compile modules using headers. Using the complete
 source for building modules is only needed if loadable modules are not
-supported on the system or if when doing other modifications to the base
-policy. Genereally this is only suggested for experts.
+supported on the system or when doing other modifications to the base
+policy. Generally this is only suggested for experts.
 
 ##Building Using Policy Headers
 
@@ -198,7 +198,7 @@ policy package that has the policy headers.
 $ cp /usr/share/doc/refpolicy-20060307/Makefile.example ~/policy/Makefile
 ```
 
-Alternatively, this can be copied from the Reference Policy source, from
+Alternatively, this can be copied [from the Reference Policy source](https://github.com/TresysTechnology/refpolicy/blob/master/doc/Makefile.example), from
 the doc directory. The Makefile is not required, but will simplify the
 process.
 
@@ -230,18 +230,18 @@ Compiling targeted myapp module
 Creating targeted myapp.pp policy package
 ```
 
-When this succeeds, there will be a myapp.pp policy package that can be
-inserted into the running policy To load the module, you must be running
-as root, in a role allowed to run semodule. Then run semodule -i to
-insert the module into the running policy.
+When this succeeds, there will be a `myapp.pp` policy package that can be
+inserted into the running policy. To load the module, you must be running
+as root, in a role allowed to run `semodule`. Then run `semodule -i` to
+insert the module into the running policy:
 
 ``` {.wiki}
 # semodule -i myapp.pp
 ```
 
-The semodule command will only have messages if there is an error
-inserting the module. If it succeeds, semodule -l should list the myapp
-module, and the version.
+The semodule command will only print messages if there is an error
+inserting the module. If it succeeds, `semodule -l` should list the myapp
+module, and the version:
 
 ``` {.wiki}
 # semodule -l
