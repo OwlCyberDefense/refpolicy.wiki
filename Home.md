@@ -36,7 +36,7 @@ security goals as is practical. To accomplish this Reference Policy will
 provide:
 
 -   **Strong Modularity**: central to the design of the policy is strict
-    modularity. Access to resources are abstracted, and implementation
+    modularity. Accesses to resources are abstracted, and implementation
     details are encapsulated in the module.
 
 -   **Security Goals**: clearly stated security goals will for each
