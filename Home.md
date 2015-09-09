@@ -39,7 +39,7 @@ provide:
     modularity. Accesses to resources are abstracted, and implementation
     details are encapsulated in the module.
 
--   **Security Goals**: clearly stated security goals will be stated for each
+-   **Security Goals**: clearly stated security goals will be given for each
     component of the policy. This will allow policy developers to
     determine if a given component meets their security needs.
 
@@ -86,5 +86,5 @@ provide:
 
 -   **Multi-Level Security**: MLS is supported out-of-the-box without
     requiring destructive changes to the policy. It is possible to
-    compile and MLS and non-MLS policy from the same policy files by
+    compile an MLS and non-MLS policy from the same policy files by
     switching a configuration option.
