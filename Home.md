@@ -31,7 +31,7 @@ developing an SELinux policy. In reality, different systems have
 different requirements and purposes and corresponding differences in the
 meaning of secure. What is a fundamental security flaw on one system
 might be acceptable, or even the primary functionality, of another. The
-challenge for a system policy is to support as many of these differring
+challenge for a system policy is to support as many of these differing
 security goals as is practical. To accomplish this Reference Policy will
 provide:
 
