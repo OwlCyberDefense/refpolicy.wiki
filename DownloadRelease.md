@@ -41,11 +41,12 @@ Reference Policy has the following run-time dependencies:
 
 | **File** | **SHA256SUM** |
 | --- | --- |
-| [refpolicy-2.20141203.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20141203.tar.bz2) | f438209c430d8a2d4ddcbe4bdd3edb46f6af7dc4913637af0b73c635e40c1522 |
+| [refpolicy-2.20151208.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20151208.tar.bz2) | 2dd2f45a7132137afe8302805c3b7839739759b9ab73dd1815c01afe34ac99de |
 
 #Previous Releases
 | **File** | **SHA256SUM** |
 | --- | --- |
+| [refpolicy-2.20141203.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20141203.tar.bz2) | f438209c430d8a2d4ddcbe4bdd3edb46f6af7dc4913637af0b73c635e40c1522 |
 | [refpolicy-2.20140311.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20140311.tar.bz2) | f69437db95548c78a5dec44c236397146b144153149009ea554d2e536e5436f7 |
 | [refpolicy-2.20130424.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20130424.tar.bz2) | 6039ba854f244a39dc727cc7db25632f7b933bb271c803772d754d4354f5aef4 |
 | [refpolicy-2.20120725.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20120725.tar.bz2) | 7cd46ed908a4001368e6509d93e306ec6c9af2bfa6b70db88c9eaaefe257c635 |
