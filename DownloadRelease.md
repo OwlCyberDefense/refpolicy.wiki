@@ -41,7 +41,7 @@ Reference Policy has the following run-time dependencies:
 
 | **File** | **SHA256SUM** |
 | --- | --- |
-| [refpolicy-2.20151208.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20151208.tar.bz2) | 2dd2f45a7132137afe8302805c3b7839739759b9ab73dd1815c01afe34ac99de |
+| [refpolicy-2.20161023.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20161023.tar.bz2) | 14c9576e2cdf0ecf656134bc59cba99589dbba2895344d2fc226bdb5d8e541c7 |
 
 #Previous Releases
 | **File** | **SHA256SUM** |
