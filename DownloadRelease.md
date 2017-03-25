@@ -1,7 +1,7 @@
 Download a Reference Policy Release
 ===================================
 
-##Dependencies
+## Dependencies
 
 [Red Hat Enterprise Linux](http://www.redhat.com/rhel),
 [Fedora](http://fedoraproject.org),
@@ -37,13 +37,14 @@ Reference Policy has the following run-time dependencies:
 -   Kernel that can support at least a version 19 policy, or higher for
     MLS or MCS policy
 
-#Current Release
+# Current Release
 
 | **File** | **SHA256SUM** |
 | --- | --- |
 | [refpolicy-2.20170204.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20170204.tar.bz2) | 5e4daee61d89dfdc8c7bf369f81c99845931e337916dc6401e301c5de57ea336 |
 
-#Previous Releases
+# Previous Releases
+
 | **File** | **SHA256SUM** |
 | --- | --- |
 | [refpolicy-2.20161023-1.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20161023-1.tar.bz2) | f056de551c17bbbd2775dfa63a94434538548c90ed1e0f0b6c2be6bf9b123e4f |
