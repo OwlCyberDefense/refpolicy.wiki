@@ -14,17 +14,17 @@ Policy; thus, these systems have all required dependencies.
 Reference Policy has the following build-time dependencies for modular
 policies:
 
--   Checkpolicy 2.1.8 or higher
--   Policycoreutils 2.1.10 or higher
--   Libsepol 2.1.4 or higher
--   Libsemanage 2.0.29 or higher
+-   Checkpolicy 2.6 or higher
+-   Policycoreutils 2.6 or higher
+-   Libsepol 2.7 or higher
+-   Libsemanage 2.6 or higher
 -   Python 2.6 or higher (only required to regenerate config files and documentation)
 
 Reference Policy has the following build-time dependencies for
 monolithic policies:
 
--   Checkpolicy 2.1.8 or higher
--   Libsepol 2.1.4 or higher
+-   Checkpolicy 2.6 or higher
+-   Libsepol 2.6 or higher
 -   Python 2.6 or higher (only required to regenerate config files and documentation)
 -   gcc
 
@@ -41,12 +41,13 @@ Reference Policy has the following run-time dependencies:
 
 | **File** | **SHA256SUM** |
 | --- | --- |
-| [refpolicy-2.20170204.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20170204.tar.bz2) | 5e4daee61d89dfdc8c7bf369f81c99845931e337916dc6401e301c5de57ea336 |
+| [refpolicy-2.20170805.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20170805.tar.bz2) | 045709f5e44199f402149b31c6aab9666bdb1540a5c5ed0312a46c90dedfa52d |
 
 # Previous Releases
 
 | **File** | **SHA256SUM** |
 | --- | --- |
+| [refpolicy-2.20170204.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20170204.tar.bz2) | 5e4daee61d89dfdc8c7bf369f81c99845931e337916dc6401e301c5de57ea336 |
 | [refpolicy-2.20161023-1.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20161023-1.tar.bz2) | f056de551c17bbbd2775dfa63a94434538548c90ed1e0f0b6c2be6bf9b123e4f |
 | [refpolicy-2.20141203.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20141203.tar.bz2) | f438209c430d8a2d4ddcbe4bdd3edb46f6af7dc4913637af0b73c635e40c1522 |
 | [refpolicy-2.20140311.tar.bz2](https://raw.githubusercontent.com/wiki/TresysTechnology/refpolicy/files/refpolicy-2.20140311.tar.bz2) | f69437db95548c78a5dec44c236397146b144153149009ea554d2e536e5436f7 |
