@@ -4,6 +4,7 @@ Download a Reference Policy Release
 ## Dependencies
 
 [Red Hat Enterprise Linux](http://www.redhat.com/rhel),
+[CentOS](https://www.centos.org),
 [Fedora](http://fedoraproject.org),
 [Gentoo](http://hardened.gentoo.org/selinux), and
 [Debian](http://www.debian.org) systems are already based on Reference
