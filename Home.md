@@ -1,3 +1,5 @@
+# **SELinux Reference Policy has moved to SELinuxProject: https://github.com/SELinuxProject/refpolicy**
+
 #SELinux Reference Policy Project Overview
 
 The SELinux Reference Policy project (refpolicy) is a complete SELinux
